@@ -34,7 +34,7 @@ You can use third party proxies such as [OpenRouter](https://openrouter.ai/), [G
 | `api_key`    | 2nYMLcw22TPl4ImiD2FM5mWSKdyfjk3jkflsYpwefPgxdfox          |
 | `gpt_model`  | accounts/fireworks/models/gemma2-9b-it                    |
 | `url_host`   | api.fireworks.ai                                          |
-| `url_path`   | /inference/v1/chat/completion                             |
+| `url_path`   | /inference/v1/chat/completions                            |
 | `url_port`   | 443                                                       |
 | `url_scheme` | https                                                     |
 
