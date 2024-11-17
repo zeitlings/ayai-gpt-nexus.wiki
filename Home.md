@@ -48,3 +48,14 @@ You can use third party proxies such as [OpenRouter](https://openrouter.ai/), [G
 | `url_path`   | /v1/chat/completions                                      |
 | `url_port`   | 443                                                       |
 | `url_scheme` | https                                                     |
+
+### DeepInfra
+
+| Key          |  Value                                                    |
+|-------------:|-----------------------------------------------------------|
+| `api_key`    | ADJzSijfDlWLOpBvLzfjsBkd4Jkw0fd40v                        |
+| `gpt_model`  | Qwen/Qwen2.5-Coder-32B-Instruct                           |
+| `url_host`   | api.deepinfra.com                                         |
+| `url_path`   | /v1/openai/chat/completions                               |
+| `url_port`   | 443                                                       |
+| `url_scheme` | https                                                     |
