@@ -59,3 +59,14 @@ You can use third party proxies such as [OpenRouter](https://openrouter.ai/), [G
 | `url_path`   | /v1/openai/chat/completions                               |
 | `url_port`   | 443                                                       |
 | `url_scheme` | https                                                     |
+
+### DeepSeek
+
+| Key          |  Value                                                    |
+|-------------:|-----------------------------------------------------------|
+| `api_key`    | sk-1285fb3477e94447b7d989851ba3717d                       |
+| `gpt_model`  | deepseek-chat                                             |
+| `url_host`   | api.deepseek.com                                          |
+| `url_path`   | /v1/chat/completions                                      |
+| `url_port`   | 443                                                       |
+| `url_scheme` | https                                                     |
